@@ -9,7 +9,7 @@ This page describes how to submit reports of wes.py returning incorrect results.
 
 Make sure to replace `yyyyMMdd` with the YearMonthDay of today (for example `20190226` -> `systeminfo_20190226.txt`) so the approperiate WES-NG definition file can be located when investigating.
 
-[1] Have Windows Update search for updates and output them in a table. The listupdates.vbs script is available from the [validation](https://github.com/bitsadmin/wesng/tree/master/validation) folder and works from Windows 7 onwards. Make sure you are connected to the Internet while executing it, and in case the results don't match the results from the regular Windows Update tool, it sometimes helps to run it again.
+[1] Have Windows Update search for updates and output them in a table. The `listupdates.vbs` script is available from the [validation](https://github.com/bitsadmin/wesng/tree/master/validation) folder and works from Windows 7 onwards. Make sure you are connected to the Internet while executing it, and in case the results don't match the results from the regular Windows Update tool, it sometimes helps to run it again.
 
 Examples are available in the [validation/systeminfos/falsepositives](https://github.com/bitsadmin/wesng/tree/master/validation/systeminfos/falsepositives) folder. 
 
