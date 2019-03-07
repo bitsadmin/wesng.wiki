@@ -1,7 +1,11 @@
-Welcome to the Windows Exploit Suggester - Next Generation wiki!
+**Welcome to the Windows Exploit Suggester - Next Generation wiki!**
 
-This wiki contains some documentation on how we can approach fixing the false positives reported by WES-NG.
+This wiki contains documentation for both people interested in performing investigation with the wes.py tool, and for developers who would like to join improving WES-NG.
 
-In case you want to join in thinking on how to reduce the number of false positives, check the [False positives investigation](https://github.com/bitsadmin/wesng/wiki/False-positives-investigation) page.
+# Users
+Check out the [Eliminating false positives](https://github.com/bitsadmin/wesng/wiki/Eliminating-false-positives) page to reduce the number of false positives reported by wes.py.
 
-In case you have any false positive results, please follow the instructions at the [Reporting false positives](https://github.com/bitsadmin/wesng/wiki/Reporting-false-positives) page on how to submit them in a way which is useful to anyone investigating.
+In case that doesn't significantly reduce the number of false positives, follow the steps at the [Report false positives](https://github.com/bitsadmin/wesng/wiki/Reporting-false-positives).
+
+# Developers
+In case you want to join in thinking on how to improve the dataset, check the [Developers](https://github.com/bitsadmin/wesng/wiki/Developers) page.
