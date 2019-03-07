@@ -1,6 +1,6 @@
 **Welcome to the Windows Exploit Suggester - Next Generation wiki!**
 
-This wiki contains documentation for both people interested in performing investigation with the wes.py tool, and for developers who would like to join improving WES-NG.
+This wiki contains documentation for both people interested in performing investigations using the wes.py tool, and for developers who would like to join improving WES-NG.
 
 # Users
 Check out the [Eliminating false positives](https://github.com/bitsadmin/wesng/wiki/Eliminating-false-positives) page to reduce the number of false positives reported by wes.py.
