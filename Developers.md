@@ -1,6 +1,6 @@
-This page is dedicated to people who want to join investigating the false positives that are showing up in the results of the Windows Exploit Suggester - Next Generation tool.
+This page is dedicated to people who want to join improving the Windows Exploit Suggester - Next Generation tool.
 
-The false positives are a challenging problem to tackle as Microsoft's large dataset of KBs consisting of various different structures and standards. Moreover, required information about supersedence of patches is missing from the dataset which makes it hard to extract senseful results from this vast amount of data.
+One of the challenges are the false positives which due to Microsoft's large dataset of KBs consisting of various different structures and standards are hard to tackle. Moreover, required information about supersedence of patches is missing from the dataset which makes it hard to extract senseful results from this vast amount of data.
 
 The first section lists the datasets we are dealing with. The next section defines what KB information is required for WES-NG to function and how KBs (should) work. The observations section list the complicating behavior of both the systeminfo output files and Microsoft's datasets. Finally, I listed some thoughts on approaches to improve the results.
 
