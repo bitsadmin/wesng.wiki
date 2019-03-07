@@ -13,4 +13,4 @@ Make sure to replace `yyyyMMdd` with the YearMonthDay of today (for example `201
 
 Examples are available in the [validation/systeminfos/falsepositives](https://github.com/bitsadmin/wesng/tree/master/validation/systeminfos/falsepositives) folder. 
 
-Zip the above files into a single archive, upload it to a filehosting like https://mega.nz/. Share the download link at the [issues](https://github.com/bitsadmin/wesng/issues) page and make sure to add the 'false positive' label to the issue.
+Zip the above files into a single archive, upload it to a filehosting like https://file.io/. Share the download link at the [issues](https://github.com/bitsadmin/wesng/issues) page and make sure to add the 'false positive' label to the issue.
