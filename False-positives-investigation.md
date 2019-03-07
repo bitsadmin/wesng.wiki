@@ -30,7 +30,7 @@ Statements regarding KnowledgeBase (KB) units
 - A KB defines which CVEs it patches
 - A KB includes one or more CVEs
 - A KB can be superseeded by another KB
-- A KB is specific for an Operating System
+- A KB can be specific for an Operating System or apply to multiple Operating Systems
 - If a KB is installed on a system, the CVEs that are listed in the KB have been mitigated
 - If a KB is installed, it also includes all KBs listed in the supersedes attribute of this KB
 - If a KB is not installed on a system and is not listed in the supersedes attribute of any other KB, the system is vulnerable to the CVEs listed in this KB
@@ -38,7 +38,7 @@ Statements regarding KnowledgeBase (KB) units
 # Observations
 ## Systeminfo
 - From the systeminfo output it is not possible to distinguish between Windows Server 2003 and Windows Server 2003 R2.
-- The list of KBs in the systeminfo outputs of Windows XP and Windows 7 (but maybe more OSs) are cut off at respectively 220 and 245 items; the full list _is_ available in the output of the 'wmic qfe' command.
+- The list of KBs in the systeminfo outputs of Windows XP, Windows 7 and Windows Server 2012 R2 (but probably more OSs) are cut off at around 245 items; the full list _is_ available in the output of the `wmic qfe list brief` command.
 - Windows XP (but probably more OSs) list hotfixes starting with a Q like Q147222.
 - Windows XP (but probably more OSs) lists hotfixes called "File 1".
 - The systeminfo output does not show the decimal build number relevant for Windows 10
@@ -53,7 +53,7 @@ In above cases, searching the Windows Update Catalog [3] for the KB numbers, _do
 # Solutions brainstorm
 These fixes can either be applied by default or by adding a flag which enables them.
 - From the systeminfo output pick the KB with the most recent publishing date and filter out all vulnerabilities for KBs that were published before this date.
-- Include a machine-readable version of the Windows 10 - Release information page [4] to the information downloaded via the --update flag, allow users to specify the exact OS build (systeminfo does not include the decimal build number) and filter out all vulnerabilities that were published before the availability date of that specific build.
+- Include a machine-readable version of the Windows 10 - Release information page [4] to the information downloaded via the `--update` flag, allow users to specify the exact OS build (systeminfo does not include the decimal build number) and filter out all vulnerabilities that were published before the availability date of that specific build.
 - Somehow collect the supersedence information from the Microsoft Update Catalog [3] which appears to be more complete than the the MSRC API [2].
 
 
