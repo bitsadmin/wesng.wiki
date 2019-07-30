@@ -3,7 +3,7 @@ From its inception there have been challenges with the false positives that were
 This page is written to investigate the output of WES-NG and greatly reduce the number of false positives by performing some investigation.
 
 # Example #1: Miguel
-As an example we will use [issue #17](https://github.com/bitsadmin/wesng/issues/17) from Miguel which systeminfo.txt file is available [here](https://github.com/bitsadmin/wesng/blob/master/validation/systeminfos/falsepositives/10_1803_x64_enterprise_es-ar_20190307_systeminfo.txt).
+As an example we will use [issue #17](https://github.com/bitsadmin/wesng/issues/17) from Miguel which systeminfo.txt file is available from the [validation folder](https://github.com/bitsadmin/wesng/tree/master/validation) (10_1803_x64_enterprise_es-ar_20190307_systeminfo.txt).
 
 When executing wes.py with this systeminfo.txt file, 'Windows 10 Version 1803 for x64-based Systems' is correctly identified and also all patches are correctly extracted from tye systeminfo output: `KB4456655, KB4465663, KB4477029, KB4477137, KB4480979, KB4487029`. According to Miguel the system is up-to-date having all patches installed to date. However, wes.py reports the following: `[+] Done. Displaying 97 of the 97 vulnerabilities found.`
 
