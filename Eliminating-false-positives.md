@@ -22,9 +22,7 @@ Using the [Microsoft Update Catalog](https://www.catalog.update.microsoft.com/) 
 
 If we take a closer look at the patch which has superseded KB4487017, we notice that this patch is `KB4487029`, and if we scroll up to the list of patches from systeminfo, it actually shows this patch! This means we caught a false positive and can safely ignore this result, eliminating 56 vulnerabilities. From [version 0.94](https://github.com/bitsadmin/wesng/blob/master/CHANGELOG.md) wes.py includes a feature to manually specify patches that can be ignored. The commandline is as follows: `wes.py systeminfo.txt -p KB4487029`.
 
-This process can be repeated for `KB4345421` (`wes.py systeminfo.txt -p KB4487029 KB4345421`) which attributes for another 39 false positives and now we are left with only 2 remaining vulnerabilities.
-
-At this moment I haven't yet looked into those, but once I did, this page will be complemented :-)
+This process can be repeated for `KB4345421` (`wes.py systeminfo.txt -p KB4487029 KB4345421`) which attributes for another 39 false positives and now we are left with only 2 vulnerabilities.
 
 # Example #2: Mats
 This example is taken from the case by Mats: [Issue 19](https://github.com/bitsadmin/wesng/issues/19) and the systeminfo file is available as an attachment to that issue (wesupdate_2019-03-07.zip).
